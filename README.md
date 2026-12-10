@@ -5,6 +5,7 @@
 
 💻 Engenheira de Software Backend (.NET / C#) • DevOps • Sustentação & AppSec<br>
 🎓 Formada em Análise e Desenvolvimento de Sistemas (UNIP)<br>
+🎓 Formada em Segurança da Informação (FATEC)<br>
 
 Curto muito construir APIs RESTful robustas e manter sistemas críticos rodando com alta disponibilidade — conectando desenvolvimento seguro, automação de pipelines CI/CD e observabilidade para resolver problemas na raiz e transformar operações complexas em ambientes confiáveis :) <br><br>
 
