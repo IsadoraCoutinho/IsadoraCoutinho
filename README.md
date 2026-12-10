@@ -1,17 +1,17 @@
 # IsadoraCoutinho
-<h1 align="center"> Oi, eu sou a Isadora 🌸 </h1>
+<h1 align="center"> Oi, eu sou a Isadora 💜 </h1>
 
 <br>
 
-💻 Profissional de TI com foco em Desenvolvimento, Qualidade (QA) e Dados<br>
-🎓 Graduada em Tecnologia da Informação pela Fatec<br>
+💻 Engenheira de Software Backend (.NET / C#) • DevOps • Sustentação & AppSec<br>
+🎓 Formada em Análise e Desenvolvimento de Sistemas (UNIP)<br>
 
-Gosto de transformar processos complexos em soluções organizadas, confiáveis e visuais — conectando código, testes de software e análise de dados para entregar produtos com excelência e atenção aos detalhes :) <br><br>
+Curto muito construir APIs RESTful robustas e manter sistemas críticos rodando com alta disponibilidade — conectando desenvolvimento seguro, automação de pipelines CI/CD e observabilidade para resolver problemas na raiz e transformar operações complexas em ambientes confiáveis :) <br><br>
 
-🔍 Explorando qualidade de software (QA), automação e visualização de dados<br>
-💜 Construindo projetos práticos e documentando cada etapa da minha evolução na tecnologia<br>
+🛡️ Explorando boas práticas de Cibersegurança (Secure SDLC), monitoramento proativo e automação<br>
+💜 Documentando soluções, compartilhando aprendizado técnico e incentivando mais mulheres na engenharia de software<br>
 
 <br><br>
 
 ## 🚀 Stacks
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,mysql,git,github,vscode)](https://skillicons.dev)<br><br>
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,java,html,css,mysql,azure,git,gitlab,linux,postman,vscode)](https://skillicons.dev)<br><br>
